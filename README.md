@@ -1,5 +1,9 @@
 # PQC Heartbeat IoT Benchmark - Nordic nRF52840
 
+**[Explore the interactive codebase map →](https://ziadmohamdd.github.io/nist-pqc-evaluation/map/)** · [Architecture map section](#architecture-map)
+
+[![Interactive codebase map of the NIST PQC heartbeat benchmark](docs/images/codebase_map.png)](https://ziadmohamdd.github.io/nist-pqc-evaluation/map/)
+
 ## Overview
 
 This README summarizes the benchmark output from `cmake-build-debug/pqc_fault_analysis` for NIST post-quantum algorithms in a heartbeat IoT scenario.
