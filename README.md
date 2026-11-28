@@ -25,6 +25,12 @@ If you use this benchmark or its results, please cite the paper:
 }
 ```
 
+## Architecture map
+
+An interactive map of the codebase, made with [Floorplan](https://github.com/haydenschmitty/floorplan): every subsystem, module and file, with a one-line description and the imports between them.
+
+**[Open the interactive codebase map →](https://ziadmohamdd.github.io/nist-pqc-evaluation/map/)**
+
 ## Device and scenario
 
 - Device: Nordic nRF52840 (Cortex-M4F @ 64 MHz)
